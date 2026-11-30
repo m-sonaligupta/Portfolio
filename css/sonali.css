@@ -55,7 +55,7 @@ button[hidden] {
   display: none!important;
 }
 
-a: focus-visible,button:focus-visible,input:focus-visible {
+a:focus-visible,button:focus-visible,input:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
 }
