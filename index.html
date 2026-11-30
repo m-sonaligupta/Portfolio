@@ -1,130 +1,170 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sonali's Portfolio Website</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css" integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous"/>	
-						
-								<!-- Google Font API integration -->
-								
-<!-- <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;900&family=Source+Sans+Pro:wght@300;900&display=swap" rel="stylesheet"> -->
-<link rel="stylesheet" href="css/sonali.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto+Slab&display=swap" rel="stylesheet">
-</head>
-    </head>
-    <body>
-        <header>
-            <div class="design">
-                <img src="img/design.png" alt="design">
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sonali Gupta — technical project coordination, AEM publishing, software delivery and ongoing AI and fullstack learning.">
+    <title>Sonali Gupta | Technology Portfolio</title>
+    <link rel="stylesheet" href="css/sonali.css">
+    <script src="js/sonali.js" defer>
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html" aria-label="Sonali Gupta home">SG<span>.</span>
+        </a>
+        <button class="menu" type="button" aria-controls="nav" aria-expanded="false" hidden>Menu</button>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#learning">Learning</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme" type="button" aria-label="Switch to light theme" hidden>Light mode</button>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <section id="about" class="hero" tabindex="-1">
+        <div>
+          <p class="eyebrow">BUILDING · LEARNING · EVOLVING</p>
+          <p class="intro">Hello, I'm Sonali Gupta.</p>
+          <h1>Connecting technology, people and <span>intelligent solutions.</span>
+          </h1>
+          <p class="role">AEM Consultant · Technical Project Coordinator · AI &amp; Fullstack Learner</p>
+          <p class="muted">I bring experience in digital content operations, software delivery and API testing to my ongoing journey in application development and automation.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Explore my work</a>
+            <a class="button" href="https://github.com/m-sonaligupta">GitHub profile ↗</a>
+          </div>
+        </div>
+        <div class="identity" aria-label="Sonali Gupta initials"><span>SG</span><small>MUMBAI · INDIA</small>
+        </div>
+      </section>
+      <div class="facts">
+        <article><strong>MCA</strong>
+          <p>Computer Applications</p>
+        </article>
+        <article><strong>AEM &amp; QA</strong>
+          <p>Digital delivery experience</p>
+        </article>
+        <article><strong>AI &amp; Fullstack</strong>
+          <p>Current learning direction</p>
+        </article>
+      </div>
+      <section id="experience" tabindex="-1">
+        <p class="eyebrow">01 / PROFESSIONAL JOURNEY</p>
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article>
+            <p class="date">2025 – Present</p>
+            <h3>AEM Consultant</h3>
+            <p class="role">Plan.Net TechNest India · Contract</p>
+            <p>Multi-market content operations, production publishing, quality checks and cross-functional delivery coordination.</p>
+          </article>
+          <article>
+            <p class="date">2022 – 2023</p>
+            <h3>Software Engineer</h3>
+            <p class="role">Route Mobile</p>
+            <p>Technical coordination, API testing and delivery support for conversational messaging solutions.</p>
+          </article>
+          <article>
+            <p class="date">2021 – 2022</p>
+            <h3>Web Developer / QA</h3>
+            <p class="role">Accenture · Contract</p>
+            <p>Website and AEM component testing, defect tracking and collaborative delivery.</p>
+          </article>
+        </div>
+      </section>
+      <section id="projects" tabindex="-1">
+        <p class="eyebrow">02 / SELECTED WORK</p>
+        <h2>Projects &amp; experiments</h2>
+        <p class="muted">Existing academic and personal work, currently being reviewed and improved.</p>
+        <div class="projects">
+          <article class="project">
+            <div class="project-icon" aria-hidden="true">AI</div>
+            <p class="tag">ACADEMIC PROJECT · LEGACY</p>
+            <h3>Driver Drowsiness Detection</h3>
+            <p>Academic exploration of driver fatigue detection. Implementation and performance pending verification.</p>
+            <a href="https://github.com/m-sonaligupta/MCAProject">Source code ↗</a>
+          </article>
+          <article class="project">
+            <div class="project-icon" aria-hidden="true">API</div>
+            <p class="tag">API PRACTICE · UNDER REVIEW</p>
+            <h3>Weather API</h3>
+            <p>Weather data integration practice, with planned security and error-handling improvements.</p>
+            <a href="https://github.com/m-sonaligupta/Weather-API-Project">Source code ↗</a>
+          </article>
+          <article class="project">
+            <div class="project-icon" aria-hidden="true">DEV</div>
+            <p class="tag">CLOUD LEARNING · IN DEVELOPMENT</p>
+            <h3>DevOps Portfolio</h3>
+            <p>Learning roadmap for cloud infrastructure, containers, CI/CD and monitoring.</p>
+            <a href="https://github.com/m-sonaligupta/devops-portfolio">Repository ↗</a>
+          </article>
+          <article class="project">
+            <div class="project-icon" aria-hidden="true">WEB</div>
+            <p class="tag">WEB DEVELOPMENT · LEGACY</p>
+            <h3>Chiranjeev Caterers</h3>
+            <p>Static business website practice inspired by a tutorial project.</p>
+            <a href="https://github.com/m-sonaligupta/ChiranjeevCaterers">Source code ↗</a>
+          </article>
+          <article class="project">
+            <img src="img/portfolio3b.png" alt="Original PingDog project preview" loading="lazy">
+            <p class="tag">WEB DEVELOPMENT · LEGACY</p>
+            <h3>PingDog</h3>
+            <p>One-page website concept for a dog-focused service.</p>
+            <a href="portfolio.html">Project case study →</a>
+          </article>
+          <article class="project">
+            <div class="project-icon" aria-hidden="true">JS</div>
+            <p class="tag">JAVASCRIPT · LEGACY</p>
+            <h3>Early interactive experiments</h3>
+            <p>Small applications from my original web development learning journey.</p>
+            <div class="links">
+              <a href="https://github.com/m-sonaligupta/Toss">Toss</a>
+              <a href="https://github.com/m-sonaligupta/Key-Sound-Website">Key Sound</a>
+              <a href="https://github.com/m-sonaligupta/SimonGame-Project">Simon Game</a>
             </div>
-            <button class="nav-toggle" aria-label="toggle navigation">
-                <span class="hm"></span>
-            </button>
-            <nav class="nav">
-                <ul class="nav__list">
-					<li class="nav__item"><a href="#index.html" class="nav__link">Sneak Peak</a></li>
-					<li class="nav__item"><a href="index.html#about" class="nav__link">About Me</a></li>
-					<li class="nav__item"><a href="index.html#interests" class="nav__link">My Interests</a></li>
-					<li class="nav__item"><a href="index.html#experience" class="nav__link">Experiences</a></li>
-			    </ul>
-            </nav>
-        </header>
-	
-									<!-- Introduction -->
-				
-		
-        <section class="intro" id="home">
-            <h1 class="section__title section__title--intro">
-                Hi, I am <strong> Sonali Gupta</strong>
-            </h1>
-            <p class="section__subtitle section__subtitle--intro">A Programmer</p>
-            <img src="img/profilepic.jpg" alt="Sonali's picture" class="intro__img">
-        </section>
-	
-									<!-- My Interest -->
-
-						
-        <section class="my-interests" id="interests">
-            <h2 class="section__title section__title--interests">Area of Interests</h2>
-            <div class="interests">
-                <div class="interest">
-                    <h3>Design + Development</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                </div> 
-                
-                <div class="interest">
-                    <h3>Application Development</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                </div> 
-                
-                <div class="interest">
-                    <h3>Security Services</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                </div> 
-            </div> 
-            
-            <a href="#interests" class="btn">My Interests</a>
-        </section>
-	
-								<!-- About Me -->
-						
-        <section class="about-me" id="about">
-           <h2 class="section__title section__title--about">Who I am</h2>
-           <p class="section__subtitle section__subtitle--about">Post Graduate (MCA)</p>
-           
-           <div class="about-me__body">
-               <p>I am a computer science student where I completed my bachelors and masters in the same. I always wanted to be a Full Stack Developer and able to contribute in projects to help form a better society.</p>
-               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-           </div>
-           
-           <img src="img/profilepic.jpg" alt="About her" class="about-me__img">
-        </section>
-
-								<!-- My Experience -->
-								
-
-        <section class="my-experience" id="experience">
-            <h2 class="section__title section__title--expereince">My Projects</h2>
-            <p class="section__subtitle section__subtitle--experience">A selection of my range of work into Web Developemnt</p>
-            
-            <div class="portfolio">
-                <a href="https://m-sonaligupta.github.io/Toss/" class="portfolio__item">
-                    <img src="img/portfolio1.png" alt="" class="portfolio__img">
-                </a>
-                
-                <a href="https://m-sonaligupta.github.io/Key-Sound-Website/" class="portfolio__item">
-                    <img src="img/portfolio2.png" alt="" class="portfolio__img">
-                </a>
-
-                <a href="https://m-sonaligupta.github.io/SimonGame-Project/ " class="portfolio__item">
-                    <img src="img/portfolio4.png" alt="" class="portfolio__img">
-                </a>
-
-                <a href="portfolio.html" class="portfolio__item">
-                    <img src="img/portfolio3b.png" alt="" class="portfolio__img">
-                </a>
-
-            </div>
-        </section>
-        
-							<!-- Footer -->
-		
-        <footer class="footer">
-         <a href="mailto:sonalitraintech@gmail.com" class="footer__link">emailme@mail.com</a>
-         <ul class="social-list">
-		<!--	<li class="social-list__item"><a class="social-list__link" href="www.linkedin.com/in/m-sonaligupta"><i class="fab fa-linkedin-in"></i></a></li>
-			<li class="social-list__item"><a class="social-list__link" href="https://twitter.com/m-sonaligupta"><i class="fab fa-twitter"></i></a></li>-->
-			<li class="social-list__item"><a class="social-list__link" href="https://www.hackerrank.com/m_sonaligupta"><i class="fab fa-hackerrank"></i></a></li>
-			<li class="social-list__item"><a class="social-list__link" href="https://www.techgig.com/msonaligupta"><i class="fas fa-window-restore"></i></a></li>
-			<li class="social-list__item"><a class="social-list__link" href="https://github.com/m-sonaligupta"><i class="fab fa-github"></i></a></li>
-	    </ul>
-        </footer>
-        
-        
-        <script src="js/sonali.js"></script>
-        
-    </body>
+          </article>
+        </div>
+      </section>
+      <section id="learning" tabindex="-1">
+        <p class="eyebrow">03 / LEARNING DASHBOARD</p>
+        <h2>My learning journey</h2>
+        <p class="muted">A self-managed learning tracker. Changes are saved in this browser only, not on GitHub. No proficiency scores are claimed.</p>
+        <p id="storage-notice" role="status" hidden>
+        </p>
+        <div class="dashboard">
+          <div class="progress-summary"><strong id="progress-count" aria-live="polite">0 of 6 milestones completed</strong>
+            <progress id="progress" max="6" value="0" aria-label="Learning milestones completed">0%</progress>
+            <p class="muted">Suggested milestones, not verified qualifications.</p>
+          </div>
+          <div class="milestones">
+            <label><input type="checkbox" disabled data-milestone="python"> Complete a Python practice application</label>
+            <label><input type="checkbox" disabled data-milestone="frontend"> Modernise and test the portfolio frontend</label>
+            <label><input type="checkbox" disabled data-milestone="n8n"> Document an n8n workflow</label>
+            <label><input type="checkbox" disabled data-milestone="mcp"> Build a basic MCP integration</label>
+            <label><input type="checkbox" disabled data-milestone="ai"> Evaluate an AI application with sample data</label>
+            <label><input type="checkbox" disabled data-milestone="devops"> Document a reproducible Docker / CI lab</label>
+          </div>
+        </div>
+        <noscript>
+          <p>Enable JavaScript to save learning milestones and switch themes.</p>
+        </noscript>
+      </section>
+      <section id="contact" tabindex="-1">
+        <p class="eyebrow">04 / CONNECT</p>
+        <h2>Explore my work</h2>
+        <p class="muted">Find my existing projects and follow my technical learning journey on GitHub.</p>
+        <a class="button primary" href="https://github.com/m-sonaligupta">Visit GitHub ↗</a>
+      </section>
+    </main>
+    <footer>
+      <p>Sonali Gupta · Personal technology portfolio</p>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+  </body>
 </html>
